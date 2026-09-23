@@ -1,0 +1,7 @@
+{
+  "name": "mobile-zenkysetiawan24010071",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
