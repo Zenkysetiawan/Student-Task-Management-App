@@ -1,0 +1,19 @@
+{
+  "tugas": [
+    {
+      "id": 1,
+      "judul": "Install Ionic CLI",
+      "selesai": true
+    },
+    {
+      "id": 2,
+      "judul": "Buat project Ionic Vue",
+      "selesai": true
+    },
+    {
+      "id": 3,
+      "judul": "Integrasi REST API dengan Axios",
+      "selesai": false
+    }
+  ]
+}
