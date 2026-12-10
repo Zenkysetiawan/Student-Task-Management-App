@@ -1,9 +1,17 @@
-import type { CapacitorConfig } from '@capacitor/cli';
+import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
-  appId: 'io.ionic.starter',
-  appName: 'mobile-zenkysetiawan24010071',
-  webDir: 'dist'
+  appId: "io.ionic.starter",
+  appName: "Tugas Kuliah",
+  webDir: "dist",
+
+  server: {
+    cleartext: true,
+  },
+
+  android: {
+    allowMixedContent: true,
+  },
 };
 
 export default config;
