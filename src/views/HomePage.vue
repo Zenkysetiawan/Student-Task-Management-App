@@ -177,6 +177,21 @@
                   {{ t.selesai ? "Sudah diselesaikan" : "Sedang dikerjakan" }}
                 </p>
               </ion-label>
+              <!-- Indikator jika tugas memiliki foto -->
+              <ion-icon
+                v-if="t.foto"
+                :icon="imageOutline"
+                color="medium"
+              ></ion-icon>
+
+              <!-- Tombol menuju detail tugas -->
+              <ion-button
+                slot="end"
+                fill="clear"
+                :router-link="`/tugas/${t.id}`"
+              >
+                <ion-icon slot="icon-only" :icon="chevronForward"></ion-icon>
+              </ion-button>
             </ion-item>
 
             <ion-item-options side="end">
@@ -264,6 +279,8 @@ import {
   ellipseOutline,
   logOutOutline,
   cloudOfflineOutline,
+  chevronForward,
+  imageOutline,
 } from "ionicons/icons";
 
 // 4. IMPORT CAPACITOR

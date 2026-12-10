@@ -23,6 +23,13 @@ const routes: Array<RouteRecordRaw> = [
       butuhLogin: true,
     },
   },
+
+  {
+    path: "/tugas/:id",
+    name: "Detail",
+    component: () => import("../views/DetailPage.vue"),
+    meta: { butuhLogin: true },
+  },
 ];
 
 const router = createRouter({
