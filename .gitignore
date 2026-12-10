@@ -23,6 +23,9 @@ npm-debug.log*
 /.sourcemaps
 /.versions
 /.vscode/*
+.env
+.env.*
+!.env.example
 !/.vscode/extensions.json
 /coverage
 /dist

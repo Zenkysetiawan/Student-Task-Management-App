@@ -1,6 +1,7 @@
 import axios from "axios";
+import { ambilSesi } from "./sesi";
 
-// Membuat instance Axios
+// 1. Membuat instance Axios
 const api = axios.create({
   baseURL: import.meta.env.VITE_API_URL,
   timeout: 10000,
@@ -9,7 +10,18 @@ const api = axios.create({
   },
 });
 
-// Mengubah error teknis menjadi pesan yang mudah dipahami
+// 2. Interceptor: memasang token secara otomatis
+api.interceptors.request.use(async (config) => {
+  const sesi = await ambilSesi();
+
+  if (sesi) {
+    config.headers.Authorization = `Bearer ${sesi.token}`;
+  }
+
+  return config;
+});
+
+// 3. Mengubah error menjadi pesan yang mudah dipahami
 export function pesanError(err: unknown): string {
   if (axios.isAxiosError(err)) {
     if (err.code === "ECONNABORTED") {
