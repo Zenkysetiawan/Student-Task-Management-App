@@ -1,8 +1,8 @@
 import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
-  appId: "io.ionic.starter",
-  appName: "Tugas Kuliah",
+  appId: "com.zenky.taskflow",
+  appName: "TaskFlow",
   webDir: "dist",
 
   server: {
@@ -11,6 +11,14 @@ const config: CapacitorConfig = {
 
   android: {
     allowMixedContent: true,
+  },
+
+  plugins: {
+    SystemBars: {
+      insetsHandling: "css",
+      style: "LIGHT",
+      hidden: false,
+    },
   },
 };
 

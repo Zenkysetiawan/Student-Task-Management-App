@@ -33,3 +33,13 @@ npm-debug.log*
 /platforms
 /plugins
 /www
+
+# Android signing credentials
+android/keystore.properties
+*.jks
+*.keystore
+
+# Environment variables
+.env
+.env.*
+!.env.example

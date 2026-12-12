@@ -34,8 +34,18 @@ import "@ionic/vue/css/palettes/dark.system.css";
 
 /* Theme variables */
 import "./theme/variables.css";
+import { LocalNotifications } from "@capacitor/local-notifications";
 
 defineCustomElements(window);
+
+LocalNotifications.addListener("localNotificationActionPerformed", (aksi) => {
+  const tugasId = aksi.notification.extra?.tugasId;
+
+  if (tugasId) {
+    router.push(`/tugas/${tugasId}`);
+  }
+});
+
 const app = createApp(App).use(IonicVue).use(router);
 
 router.isReady().then(() => {

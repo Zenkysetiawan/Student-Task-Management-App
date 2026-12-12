@@ -571,11 +571,18 @@ async function keluar() {
    GLOBAL PAGE
 ================================== */
 
+.main-header {
+  background: #ffffff;
+}
+
 .main-header ion-toolbar {
   --background: #ffffff;
   --color: #172b3a;
   --border-color: transparent;
-  padding: 5px 10px;
+  --padding-top: 5px;
+  --padding-bottom: 5px;
+  --padding-start: 10px;
+  --padding-end: 10px;
 }
 
 .main-content {
